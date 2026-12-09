@@ -2,9 +2,9 @@
 
 **A project-management case study.** Mythic Atlas is an interactive browser map that places the world's mythology at real coordinates: kingdoms, gods and creatures where tradition puts them.
 
-**[Full case study](https://arielzin33-creator.github.io/#project-3)**
+**[Full case study](https://arielzinger123.github.io/#project-3)**
 
-![Mythic Atlas](https://arielzin33-creator.github.io/assets/projects/project-3.jpg)
+![Mythic Atlas](https://arielzinger123.github.io/assets/projects/project-3.jpg)
 
 ## The problem
 
@@ -29,4 +29,4 @@ Delivered complete within the scope I set: a fully working interactive map, brow
 
 ---
 
-Ariel Zinger · Technical Project Manager · AI · [Portfolio](https://arielzin33-creator.github.io) · [LinkedIn](https://www.linkedin.com/in/ariel-zinger-1067936b/)
+Ariel Zinger · Technical Project Manager · AI · [Portfolio](https://arielzinger123.github.io) · [LinkedIn](https://www.linkedin.com/in/ariel-zinger-1067936b/)
